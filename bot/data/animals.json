@@ -1,0 +1,30 @@
+{
+  "common": [
+    "mouse",
+    "rabbit",
+    "cat",
+    "dog",
+    "fox",
+    "boar"
+  ],
+  "uncommon": [
+    "wolf",
+    "eagle",
+    "deer",
+    "otter"
+  ],
+  "rare": [
+    "tiger",
+    "bear",
+    "panda",
+    "dolphin"
+  ],
+  "epic": [
+    "phoenix",
+    "griffin"
+  ],
+  "legendary": [
+    "dragon",
+    "unicorn"
+  ]
+}

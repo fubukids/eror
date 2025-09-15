@@ -1,0 +1,41 @@
+{
+  "default": {
+    "rates": {
+      "legendary": 1,
+      "epic": 5,
+      "rare": 15,
+      "uncommon": 29,
+      "common": 50
+    },
+    "pool": {
+      "legendary": [
+        "dragon",
+        "unicorn"
+      ],
+      "epic": [
+        "phoenix",
+        "griffin"
+      ],
+      "rare": [
+        "tiger",
+        "bear",
+        "panda",
+        "dolphin"
+      ],
+      "uncommon": [
+        "wolf",
+        "eagle",
+        "deer",
+        "otter"
+      ],
+      "common": [
+        "mouse",
+        "rabbit",
+        "cat",
+        "dog",
+        "fox",
+        "boar"
+      ]
+    }
+  }
+}
